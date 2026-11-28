@@ -1,0 +1,17 @@
+=== mulai e64_scl0.1_s1_seeds3 14:31
+e64_scl0.1_s1_seeds3: AUC video OOF 0.9554 | 211s
+=== mulai e64_scl0.3_s1_seeds3 14:34
+e64_scl0.3_s1_seeds3: AUC video OOF 0.9554 | 217s
+=== mulai e64_ms_scl0.1_s1_seeds3 14:38
+e64_ms_scl0.1_s1_seeds3: AUC video OOF 0.9454 | 280s
+=== mulai e64_ms_scl0.1_swpk_s1_seeds3 14:43
+e64_ms_scl0.1_swpk_s1_seeds3: AUC video OOF 0.9312 | 211s
+E55 w2 (3 seed sama)       F1 A 0.7967 (seed min 0.778) | AUC 0.8797 | F1 B 0.7878 | %pos normal 11.3 | UseSW 77.2 ChkSW-FP 15.5 Peek 57.5 LookA-FP 14.1 RHN 61.0 | test pos 333 0->1 4 1->0 5
+e64_scl0.1_s1_seeds3       F1 A 0.7968 (seed min 0.780) | AUC 0.8800 | F1 B 0.7869 | %pos normal 11.3 | UseSW 77.5 ChkSW-FP 15.2 Peek 56.9 LookA-FP 14.1 RHN 61.0 | test pos 335 0->1 5 1->0 4
+E55 w2 (3 seed sama)       F1 A 0.7967 (seed min 0.778) | AUC 0.8797 | F1 B 0.7878 | %pos normal 11.3 | UseSW 77.2 ChkSW-FP 15.5 Peek 57.5 LookA-FP 14.1 RHN 61.0 | test pos 333 0->1 4 1->0 5
+e64_scl0.3_s1_seeds3       F1 A 0.7978 (seed min 0.781) | AUC 0.8809 | F1 B 0.7868 | %pos normal 11.3 | UseSW 78.1 ChkSW-FP 15.2 Peek 57.5 LookA-FP 14.3 RHN 61.3 | test pos 339 0->1 8 1->0 3
+E55 w2 (3 seed sama)       F1 A 0.7967 (seed min 0.778) | AUC 0.8797 | F1 B 0.7878 | %pos normal 11.3 | UseSW 77.2 ChkSW-FP 15.5 Peek 57.5 LookA-FP 14.1 RHN 61.0 | test pos 333 0->1 4 1->0 5
+e64_ms_scl0.1_s1_seeds3    F1 A 0.7909 (seed min 0.786) | AUC 0.8609 | F1 B 0.7834 | %pos normal 10.4 | UseSW 77.2 ChkSW-FP 14.3 Peek 50.1 LookA-FP 13.7 RHN 55.4 | test pos 288 0->1 14 1->0 60
+E55 w2 (3 seed sama)       F1 A 0.7967 (seed min 0.778) | AUC 0.8797 | F1 B 0.7878 | %pos normal 11.3 | UseSW 77.2 ChkSW-FP 15.5 Peek 57.5 LookA-FP 14.1 RHN 61.0 | test pos 333 0->1 4 1->0 5
+e64_ms_scl0.1_swpk_s1_seeds3 F1 A 0.7856 (seed min 0.780) | AUC 0.8569 | F1 B 0.7818 | %pos normal  9.9 | UseSW 77.2 ChkSW-FP 13.1 Peek 44.2 LookA-FP 14.3 RHN 52.6 | test pos 294 0->1 21 1->0 61
+E64 SELESAI 14:46

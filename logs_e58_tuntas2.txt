@@ -1,0 +1,38 @@
+=== deim percobaan 1 mulai fold 4 23:22 -> logs_e58_deim_r2322.txt
+fold 4 AUC frame 0.714 | n_train 33707 (pos 13604) | 1898s
+>=  1 frame cheat: F1 A 0.517 | %pos normal 55.6 | AUC skor k-terbesar 0.695
+>=  2 frame cheat: F1 A 0.527 | %pos normal 53.5 | AUC skor k-terbesar 0.695
+>=  3 frame cheat: F1 A 0.532 | %pos normal 52.3 | AUC skor k-terbesar 0.695
+>=  5 frame cheat: F1 A 0.541 | %pos normal 50.2 | AUC skor k-terbesar 0.694
+>= 10 frame cheat: F1 A 0.557 | %pos normal 46.6 | AUC skor k-terbesar 0.693
+>= 15 frame cheat: F1 A 0.573 | %pos normal 43.2 | AUC skor k-terbesar 0.692
+rata-rata 30 frame: AUC A 0.696 | F1 terbaik di ambang OOF 0.601
+=== deim selesai percobaan 1 23:59
+deim sudah tuntas
+=== detr percobaan 1 mulai fold 4 00:00 -> logs_e58_detr_r0000.txt
+fold 4 AUC frame 0.700 | n_train 33707 (pos 13604) | 6229s
+>=  1 frame cheat: F1 A 0.543 | %pos normal 52.4 | AUC skor k-terbesar 0.728
+>=  2 frame cheat: F1 A 0.552 | %pos normal 50.6 | AUC skor k-terbesar 0.731
+>=  3 frame cheat: F1 A 0.558 | %pos normal 49.4 | AUC skor k-terbesar 0.731
+>=  5 frame cheat: F1 A 0.567 | %pos normal 47.4 | AUC skor k-terbesar 0.732
+>= 10 frame cheat: F1 A 0.578 | %pos normal 44.4 | AUC skor k-terbesar 0.733
+>= 15 frame cheat: F1 A 0.588 | %pos normal 41.5 | AUC skor k-terbesar 0.733
+rata-rata 30 frame: AUC A 0.731 | F1 terbaik di ambang OOF 0.613
+=== detr selesai percobaan 1 01:58
+detr sudah tuntas
+=== yolo26 percobaan 1 mulai fold 0 01:59 -> logs_e58_yolo26_r0159.txt
+fold 0 AUC frame 0.841 | n_train 32336 (pos 13134) | 1933s
+fold 1 AUC frame 0.791 | n_train 33797 (pos 13697) | 1945s
+fold 2 AUC frame 0.787 | n_train 33859 (pos 13798) | 3034s
+fold 3 AUC frame 0.763 | n_train 33997 (pos 13891) | 3151s
+fold 4 AUC frame 0.750 | n_train 33707 (pos 13604) | 3108s
+>=  1 frame cheat: F1 A 0.555 | %pos normal 51.1 | AUC skor k-terbesar 0.762
+>=  2 frame cheat: F1 A 0.568 | %pos normal 48.6 | AUC skor k-terbesar 0.763
+>=  3 frame cheat: F1 A 0.577 | %pos normal 46.8 | AUC skor k-terbesar 0.763
+>=  5 frame cheat: F1 A 0.590 | %pos normal 44.4 | AUC skor k-terbesar 0.763
+>= 10 frame cheat: F1 A 0.614 | %pos normal 39.7 | AUC skor k-terbesar 0.762
+>= 15 frame cheat: F1 A 0.626 | %pos normal 36.6 | AUC skor k-terbesar 0.760
+rata-rata 30 frame: AUC A 0.762 | F1 terbaik di ambang OOF 0.661
+=== yolo26 selesai percobaan 1 06:11
+yolo26 sudah tuntas
+E58 TUNTAS SEMUA

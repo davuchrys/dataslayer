@@ -1,0 +1,31 @@
+frame: normal 99293 | positif 34081 | diabaikan 66583
+lanjut dari fold 4
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  59%|█████▉    | 310/522 [00:00<00:00, 2853.61it/s]Loading weights: 100%|██████████| 522/522 [00:00<00:00, 4805.10it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Traceback (most recent call last):
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 217, in <module>
+    main()
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 191, in main
+    (loss / ACC).backward(); tot += loss.item()
+    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\autograd\graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: bad allocation

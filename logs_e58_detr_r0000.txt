@@ -1,0 +1,31 @@
+frame: normal 99293 | positif 34081 | diabaikan 66583
+lanjut dari fold 4
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  38%|███▊      | 199/522 [00:00<00:00, 1515.55it/s]Loading weights:  67%|██████▋   | 351/522 [00:00<00:00, 978.74it/s] Loading weights: 100%|██████████| 522/522 [00:00<00:00, 1370.12it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fold 4 ep 0 loss 0.4146 (1397s)
+fold 4 ep 1 loss 0.0544 (2778s)
+fold 4 ep 2 loss 0.0128 (4161s)
+fold 4 ep 3 loss 0.0038 (5540s)
+fold 4 AUC frame 0.700 | n_train 33707 (pos 13604) | 6229s
+
+[detr E58 640x360] E49 (pembanding): F1 A 0,797 | E53 YOLO26s-cls 0,589-0,624 | E52 DINOv2 beku 0,615-0,663
+>=  1 frame cheat: F1 A 0.543 | %pos normal 52.4 | AUC skor k-terbesar 0.728
+>=  2 frame cheat: F1 A 0.552 | %pos normal 50.6 | AUC skor k-terbesar 0.731
+>=  3 frame cheat: F1 A 0.558 | %pos normal 49.4 | AUC skor k-terbesar 0.731
+>=  5 frame cheat: F1 A 0.567 | %pos normal 47.4 | AUC skor k-terbesar 0.732
+>= 10 frame cheat: F1 A 0.578 | %pos normal 44.4 | AUC skor k-terbesar 0.733
+>= 15 frame cheat: F1 A 0.588 | %pos normal 41.5 | AUC skor k-terbesar 0.733
+rata-rata 30 frame: AUC A 0.731 | F1 terbaik di ambang OOF 0.613

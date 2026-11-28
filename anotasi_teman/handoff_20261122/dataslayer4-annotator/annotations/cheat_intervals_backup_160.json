@@ -1,0 +1,1814 @@
+{
+ "01_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 409,
+  "intervals": [
+   [
+    185,
+    244
+   ],
+   [
+    314,
+    373
+   ]
+  ]
+ },
+ "01_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 463,
+  "intervals": [
+   [
+    206,
+    416
+   ]
+  ]
+ },
+ "01_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 443,
+  "intervals": [
+   [
+    203,
+    311
+   ],
+   [
+    377,
+    426
+   ]
+  ]
+ },
+ "01_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 448,
+  "intervals": [
+   [
+    205,
+    377
+   ]
+  ]
+ },
+ "01_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 449,
+  "intervals": [
+   [
+    216,
+    266
+   ]
+  ]
+ },
+ "01_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 488,
+  "intervals": [
+   [
+    259,
+    423
+   ]
+  ]
+ },
+ "01_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 489,
+  "intervals": [
+   [
+    231,
+    322
+   ],
+   [
+    405,
+    443
+   ]
+  ]
+ },
+ "01_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 466,
+  "intervals": [
+   [
+    230,
+    377
+   ]
+  ]
+ },
+ "02_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 494,
+  "intervals": [
+   [
+    240,
+    389
+   ]
+  ]
+ },
+ "02_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 488,
+  "intervals": [
+   [
+    208,
+    435
+   ]
+  ]
+ },
+ "02_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 478,
+  "intervals": [
+   [
+    216,
+    288
+   ],
+   [
+    380,
+    443
+   ]
+  ]
+ },
+ "02_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 481,
+  "intervals": [
+   [
+    276,
+    417
+   ]
+  ]
+ },
+ "02_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 532,
+  "intervals": [
+   [
+    268,
+    399
+   ]
+  ]
+ },
+ "02_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 504,
+  "intervals": [
+   [
+    351,
+    449
+   ]
+  ]
+ },
+ "02_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 476,
+  "intervals": [
+   [
+    229,
+    303
+   ],
+   [
+    395,
+    459
+   ]
+  ]
+ },
+ "02_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 490,
+  "intervals": [
+   [
+    284,
+    425
+   ]
+  ]
+ },
+ "03_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 460,
+  "intervals": [
+   [
+    200,
+    283
+   ]
+  ]
+ },
+ "03_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 465,
+  "intervals": [
+   [
+    216,
+    406
+   ]
+  ]
+ },
+ "03_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 463,
+  "intervals": [
+   [
+    191,
+    258
+   ],
+   [
+    288,
+    358
+   ]
+  ]
+ },
+ "03_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 469,
+  "intervals": [
+   [
+    244,
+    450
+   ]
+  ]
+ },
+ "03_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 465,
+  "intervals": [
+   [
+    230,
+    334
+   ]
+  ]
+ },
+ "03_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 485,
+  "intervals": [
+   [
+    304,
+    408
+   ]
+  ]
+ },
+ "03_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 480,
+  "intervals": [
+   [
+    213,
+    280
+   ],
+   [
+    321,
+    375
+   ]
+  ]
+ },
+ "03_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 484,
+  "intervals": [
+   [
+    259,
+    470
+   ]
+  ]
+ },
+ "04_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 502,
+  "intervals": [
+   [
+    220,
+    289
+   ],
+   [
+    317,
+    346
+   ],
+   [
+    443,
+    471
+   ]
+  ]
+ },
+ "04_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 445,
+  "intervals": [
+   [
+    187,
+    307
+   ]
+  ]
+ },
+ "04_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 488,
+  "intervals": [
+   [
+    155,
+    268
+   ],
+   [
+    369,
+    467
+   ]
+  ]
+ },
+ "04_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 470,
+  "intervals": [
+   [
+    198,
+    346
+   ]
+  ]
+ },
+ "04_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 481,
+  "intervals": [
+   [
+    225,
+    281
+   ],
+   [
+    414,
+    461
+   ]
+  ]
+ },
+ "04_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 472,
+  "intervals": [
+   [
+    246,
+    290
+   ]
+  ]
+ },
+ "04_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 499,
+  "intervals": [
+   [
+    177,
+    302
+   ],
+   [
+    399,
+    485
+   ]
+  ]
+ },
+ "04_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 470,
+  "intervals": [
+   [
+    221,
+    371
+   ]
+  ]
+ },
+ "05_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 460,
+  "intervals": [
+   [
+    233,
+    413
+   ]
+  ]
+ },
+ "05_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 473,
+  "intervals": [
+   [
+    208,
+    406
+   ]
+  ]
+ },
+ "05_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 494,
+  "intervals": [
+   [
+    214,
+    325
+   ],
+   [
+    373,
+    454
+   ]
+  ]
+ },
+ "05_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 512,
+  "intervals": [
+   [
+    251,
+    438
+   ]
+  ]
+ },
+ "05_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 477,
+  "intervals": [
+   [
+    243,
+    363
+   ]
+  ]
+ },
+ "05_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 483,
+  "intervals": [
+   [
+    262,
+    391
+   ]
+  ]
+ },
+ "05_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 493,
+  "intervals": [
+   [
+    219,
+    321
+   ],
+   [
+    383,
+    445
+   ]
+  ]
+ },
+ "05_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 489,
+  "intervals": [
+   [
+    261,
+    445
+   ]
+  ]
+ },
+ "06_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 474,
+  "intervals": [
+   [
+    247,
+    353
+   ]
+  ]
+ },
+ "06_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 467,
+  "intervals": [
+   [
+    222,
+    333
+   ]
+  ]
+ },
+ "06_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 516,
+  "intervals": [
+   [
+    232,
+    351
+   ],
+   [
+    434,
+    513
+   ]
+  ]
+ },
+ "06_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 472,
+  "intervals": [
+   [
+    242,
+    429
+   ]
+  ]
+ },
+ "06_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 509,
+  "intervals": [
+   [
+    267,
+    389
+   ]
+  ]
+ },
+ "06_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 475,
+  "intervals": [
+   [
+    283,
+    374
+   ]
+  ]
+ },
+ "06_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 470,
+  "intervals": [
+   [
+    237,
+    354
+   ]
+  ]
+ },
+ "06_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 493,
+  "intervals": [
+   [
+    273,
+    446
+   ]
+  ]
+ },
+ "07_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 485,
+  "intervals": [
+   [
+    285,
+    378
+   ]
+  ]
+ },
+ "07_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 471,
+  "intervals": [
+   [
+    253,
+    430
+   ]
+  ]
+ },
+ "07_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 463,
+  "intervals": [
+   [
+    227,
+    311
+   ],
+   [
+    358,
+    438
+   ]
+  ]
+ },
+ "07_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 524,
+  "intervals": [
+   [
+    257,
+    499
+   ]
+  ]
+ },
+ "07_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 504,
+  "intervals": [
+   [
+    261,
+    397
+   ]
+  ]
+ },
+ "07_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 470,
+  "intervals": [
+   [
+    295,
+    448
+   ]
+  ]
+ },
+ "07_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 471,
+  "intervals": [
+   [
+    247,
+    317
+   ],
+   [
+    374,
+    455
+   ]
+  ]
+ },
+ "07_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 510,
+  "intervals": [
+   [
+    251,
+    488
+   ]
+  ]
+ },
+ "08_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 494,
+  "intervals": [
+   [
+    288,
+    397
+   ]
+  ]
+ },
+ "08_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 469,
+  "intervals": [
+   [
+    254,
+    389
+   ]
+  ]
+ },
+ "08_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 482,
+  "intervals": [
+   [
+    218,
+    286
+   ],
+   [
+    342,
+    440
+   ]
+  ]
+ },
+ "08_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 479,
+  "intervals": [
+   [
+    266,
+    407
+   ]
+  ]
+ },
+ "08_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 518,
+  "intervals": [
+   [
+    291,
+    411
+   ]
+  ]
+ },
+ "08_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 487,
+  "intervals": [
+   [
+    316,
+    400
+   ]
+  ]
+ },
+ "08_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 461,
+  "intervals": [
+   [
+    234,
+    296
+   ],
+   [
+    302,
+    363
+   ],
+   [
+    363,
+    452
+   ]
+  ]
+ },
+ "08_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 475,
+  "intervals": [
+   [
+    277,
+    421
+   ]
+  ]
+ },
+ "09_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 470,
+  "intervals": [
+   [
+    193,
+    352
+   ],
+   [
+    373,
+    442
+   ]
+  ]
+ },
+ "09_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 487,
+  "intervals": [
+   [
+    221,
+    443
+   ]
+  ]
+ },
+ "09_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 508,
+  "intervals": [
+   [
+    230,
+    373
+   ],
+   [
+    400,
+    508
+   ]
+  ]
+ },
+ "09_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 483,
+  "intervals": [
+   [
+    238,
+    463
+   ]
+  ]
+ },
+ "09_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 495,
+  "intervals": [
+   [
+    222,
+    376
+   ],
+   [
+    396,
+    448
+   ]
+  ]
+ },
+ "09_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 493,
+  "intervals": [
+   [
+    239,
+    457
+   ]
+  ]
+ },
+ "09_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 524,
+  "intervals": [
+   [
+    235,
+    377
+   ],
+   [
+    491,
+    523
+   ]
+  ]
+ },
+ "09_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 473,
+  "intervals": [
+   [
+    254,
+    472
+   ]
+  ]
+ },
+ "10_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 466,
+  "intervals": [
+   [
+    258,
+    406
+   ]
+  ]
+ },
+ "10_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 479,
+  "intervals": [
+   [
+    238,
+    390
+   ]
+  ]
+ },
+ "10_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 531,
+  "intervals": [
+   [
+    252,
+    392
+   ]
+  ]
+ },
+ "10_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 437,
+  "intervals": [
+   [
+    234,
+    389
+   ]
+  ]
+ },
+ "10_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 464,
+  "intervals": [
+   [
+    256,
+    409
+   ]
+  ]
+ },
+ "10_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 465,
+  "intervals": [
+   [
+    250,
+    413
+   ]
+  ]
+ },
+ "10_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 543,
+  "intervals": [
+   [
+    279,
+    408
+   ]
+  ]
+ },
+ "10_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 461,
+  "intervals": [
+   [
+    247,
+    405
+   ]
+  ]
+ },
+ "11_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 492,
+  "intervals": [
+   [
+    259,
+    491
+   ]
+  ]
+ },
+ "11_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 463,
+  "intervals": [
+   [
+    201,
+    341
+   ]
+  ]
+ },
+ "11_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 450,
+  "intervals": [
+   [
+    225,
+    305
+   ],
+   [
+    323,
+    441
+   ]
+  ]
+ },
+ "11_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 426,
+  "intervals": [
+   [
+    254,
+    421
+   ]
+  ]
+ },
+ "11_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 494,
+  "intervals": [
+   [
+    256,
+    483
+   ]
+  ]
+ },
+ "11_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 475,
+  "intervals": [
+   [
+    228,
+    330
+   ]
+  ]
+ },
+ "11_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 476,
+  "intervals": [
+   [
+    249,
+    331
+   ],
+   [
+    343,
+    472
+   ]
+  ]
+ },
+ "11_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 495,
+  "intervals": [
+   [
+    276,
+    495
+   ]
+  ]
+ },
+ "12_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 475,
+  "intervals": [
+   [
+    274,
+    431
+   ]
+  ]
+ },
+ "12_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 479,
+  "intervals": [
+   [
+    273,
+    448
+   ]
+  ]
+ },
+ "12_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 486,
+  "intervals": [
+   [
+    227,
+    314
+   ],
+   [
+    388,
+    460
+   ]
+  ]
+ },
+ "12_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 485,
+  "intervals": [
+   [
+    242,
+    373
+   ]
+  ]
+ },
+ "12_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 467,
+  "intervals": [
+   [
+    264,
+    397
+   ]
+  ]
+ },
+ "12_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 486,
+  "intervals": [
+   [
+    271,
+    449
+   ]
+  ]
+ },
+ "12_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 475,
+  "intervals": [
+   [
+    237,
+    326
+   ],
+   [
+    401,
+    472
+   ]
+  ]
+ },
+ "12_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 502,
+  "intervals": [
+   [
+    253,
+    381
+   ],
+   [
+    442,
+    501
+   ]
+  ]
+ },
+ "13_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 511,
+  "intervals": [
+   [
+    275,
+    467
+   ]
+  ]
+ },
+ "13_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 514,
+  "intervals": [
+   [
+    275,
+    514
+   ]
+  ]
+ },
+ "13_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 518,
+  "intervals": [
+   [
+    255,
+    362
+   ],
+   [
+    432,
+    514
+   ]
+  ]
+ },
+ "13_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 486,
+  "intervals": [
+   [
+    269,
+    438
+   ]
+  ]
+ },
+ "13_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 497,
+  "intervals": [
+   [
+    269,
+    470
+   ]
+  ]
+ },
+ "13_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 547,
+  "intervals": [
+   [
+    280,
+    517
+   ]
+  ]
+ },
+ "13_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 523,
+  "intervals": [
+   [
+    271,
+    381
+   ],
+   [
+    449,
+    521
+   ]
+  ]
+ },
+ "13_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 489,
+  "intervals": [
+   [
+    274,
+    445
+   ]
+  ]
+ },
+ "14_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 454,
+  "intervals": [
+   [
+    276,
+    379
+   ]
+  ]
+ },
+ "14_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 456,
+  "intervals": [
+   [
+    214,
+    350
+   ]
+  ]
+ },
+ "14_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 450,
+  "intervals": [
+   [
+    243,
+    332
+   ],
+   [
+    360,
+    439
+   ]
+  ]
+ },
+ "14_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 483,
+  "intervals": [
+   [
+    258,
+    390
+   ],
+   [
+    419,
+    464
+   ]
+  ]
+ },
+ "14_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 465,
+  "intervals": [
+   [
+    267,
+    364
+   ]
+  ]
+ },
+ "14_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 469,
+  "intervals": [
+   [
+    231,
+    357
+   ]
+  ]
+ },
+ "14_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 470,
+  "intervals": [
+   [
+    267,
+    361
+   ],
+   [
+    381,
+    451
+   ]
+  ]
+ },
+ "14_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 463,
+  "intervals": [
+   [
+    268,
+    419
+   ]
+  ]
+ },
+ "15_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 463,
+  "intervals": [
+   [
+    260,
+    342
+   ]
+  ]
+ },
+ "15_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 465,
+  "intervals": [
+   [
+    227,
+    369
+   ]
+  ]
+ },
+ "15_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 477,
+  "intervals": [
+   [
+    238,
+    317
+   ],
+   [
+    359,
+    444
+   ]
+  ]
+ },
+ "15_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 473,
+  "intervals": [
+   [
+    241,
+    363
+   ]
+  ]
+ },
+ "15_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 488,
+  "intervals": [
+   [
+    242,
+    355
+   ]
+  ]
+ },
+ "15_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 497,
+  "intervals": [
+   [
+    235,
+    374
+   ]
+  ]
+ },
+ "15_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 520,
+  "intervals": [
+   [
+    249,
+    333
+   ],
+   [
+    374,
+    461
+   ]
+  ]
+ },
+ "15_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 515,
+  "intervals": [
+   [
+    248,
+    352
+   ]
+  ]
+ },
+ "16_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 468,
+  "intervals": [
+   [
+    260,
+    380
+   ],
+   [
+    406,
+    459
+   ]
+  ]
+ },
+ "16_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 486,
+  "intervals": [
+   [
+    211,
+    311
+   ],
+   [
+    336,
+    391
+   ]
+  ]
+ },
+ "16_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 496,
+  "intervals": [
+   [
+    227,
+    333
+   ],
+   [
+    420,
+    486
+   ]
+  ]
+ },
+ "16_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 482,
+  "intervals": [
+   [
+    261,
+    444
+   ]
+  ]
+ },
+ "16_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 485,
+  "intervals": [
+   [
+    244,
+    386
+   ],
+   [
+    415,
+    469
+   ]
+  ]
+ },
+ "16_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 476,
+  "intervals": [
+   [
+    222,
+    322
+   ]
+  ]
+ },
+ "16_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 554,
+  "intervals": [
+   [
+    234,
+    340
+   ],
+   [
+    426,
+    501
+   ]
+  ]
+ },
+ "16_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 526,
+  "intervals": [
+   [
+    264,
+    451
+   ]
+  ]
+ },
+ "17_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 491,
+  "intervals": [
+   [
+    270,
+    419
+   ],
+   [
+    424,
+    489
+   ]
+  ]
+ },
+ "17_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 472,
+  "intervals": [
+   [
+    234,
+    354
+   ]
+  ]
+ },
+ "17_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 494,
+  "intervals": [
+   [
+    256,
+    339
+   ]
+  ]
+ },
+ "17_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 470,
+  "intervals": [
+   [
+    257,
+    432
+   ]
+  ]
+ },
+ "17_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 528,
+  "intervals": [
+   [
+    266,
+    414
+   ],
+   [
+    435,
+    507
+   ]
+  ]
+ },
+ "17_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 475,
+  "intervals": [
+   [
+    239,
+    369
+   ]
+  ]
+ },
+ "17_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 518,
+  "intervals": [
+   [
+    275,
+    356
+   ],
+   [
+    460,
+    517
+   ]
+  ]
+ },
+ "17_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 505,
+  "intervals": [
+   [
+    259,
+    447
+   ]
+  ]
+ },
+ "19_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 464,
+  "intervals": [
+   [
+    289,
+    423
+   ]
+  ]
+ },
+ "19_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 473,
+  "intervals": [
+   [
+    239,
+    350
+   ]
+  ]
+ },
+ "19_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 462,
+  "intervals": [
+   [
+    248,
+    314
+   ],
+   [
+    357,
+    409
+   ]
+  ]
+ },
+ "19_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 470,
+  "intervals": [
+   [
+    258,
+    371
+   ],
+   [
+    423,
+    467
+   ]
+  ]
+ },
+ "19_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 496,
+  "intervals": [
+   [
+    245,
+    404
+   ]
+  ]
+ },
+ "19_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 469,
+  "intervals": [
+   [
+    243,
+    333
+   ]
+  ]
+ },
+ "19_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 453,
+  "intervals": [
+   [
+    244,
+    312
+   ],
+   [
+    356,
+    410
+   ]
+  ]
+ },
+ "19_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 558,
+  "intervals": [
+   [
+    287,
+    407
+   ],
+   [
+    446,
+    507
+   ]
+  ]
+ },
+ "20_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 503,
+  "intervals": [
+   [
+    312,
+    422
+   ]
+  ]
+ },
+ "20_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 465,
+  "intervals": [
+   [
+    256,
+    386
+   ]
+  ]
+ },
+ "20_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 487,
+  "intervals": [
+   [
+    249,
+    333
+   ],
+   [
+    406,
+    485
+   ]
+  ]
+ },
+ "20_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 494,
+  "intervals": [
+   [
+    266,
+    462
+   ]
+  ]
+ },
+ "20_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 512,
+  "intervals": [
+   [
+    275,
+    447
+   ]
+  ]
+ },
+ "20_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 473,
+  "intervals": [
+   [
+    276,
+    401
+   ]
+  ]
+ },
+ "20_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 491,
+  "intervals": [
+   [
+    243,
+    319
+   ],
+   [
+    404,
+    485
+   ]
+  ]
+ },
+ "20_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 509,
+  "intervals": [
+   [
+    262,
+    474
+   ]
+  ]
+ },
+ "22_front_Looking_Under_the_Desk": {
+  "fps": 30.0,
+  "n_frames": 457,
+  "intervals": [
+   [
+    234,
+    357
+   ]
+  ]
+ },
+ "22_front_Reading_Hidden_Notes": {
+  "fps": 30.0,
+  "n_frames": 534,
+  "intervals": [
+   [
+    193,
+    345
+   ]
+  ]
+ },
+ "22_front_Repeated_Peeking": {
+  "fps": 30.0,
+  "n_frames": 493,
+  "intervals": [
+   [
+    213,
+    284
+   ],
+   [
+    388,
+    456
+   ]
+  ]
+ },
+ "22_front_Using_Smartwatch": {
+  "fps": 30.0,
+  "n_frames": 461,
+  "intervals": [
+   [
+    192,
+    361
+   ],
+   [
+    407,
+    453
+   ]
+  ]
+ },
+ "22_side_Looking_Under_the_Desk": {
+  "fps": 29.97,
+  "n_frames": 486,
+  "intervals": [
+   [
+    220,
+    375
+   ]
+  ]
+ },
+ "22_side_Reading_Hidden_Notes": {
+  "fps": 29.97,
+  "n_frames": 491,
+  "intervals": [
+   [
+    198,
+    352
+   ]
+  ]
+ },
+ "22_side_Repeated_Peeking": {
+  "fps": 29.97,
+  "n_frames": 501,
+  "intervals": [
+   [
+    212,
+    298
+   ]
+  ]
+ },
+ "22_side_Using_Smartwatch": {
+  "fps": 29.97,
+  "n_frames": 494,
+  "intervals": [
+   [
+    196,
+    363
+   ],
+   [
+    413,
+    465
+   ]
+  ]
+ }
+}

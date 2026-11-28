@@ -1,0 +1,35 @@
+frame: normal 99293 | positif 25358 | diabaikan 75306
+fold 0 ep 0 loss 0.3335 (126s)
+fold 0 ep 1 loss 0.0275 (206s)
+fold 0 ep 2 loss 0.0093 (295s)
+fold 0 ep 3 loss 0.0031 (389s)
+fold 0 AUC frame 0.772 | n_train 27975 (pos 8773) | 525s
+fold 1 ep 0 loss 0.3220 (127s)
+fold 1 ep 1 loss 0.0317 (211s)
+fold 1 ep 2 loss 0.0074 (286s)
+fold 1 ep 3 loss 0.0025 (358s)
+fold 1 AUC frame 0.774 | n_train 29436 (pos 9336) | 491s
+fold 2 ep 0 loss 0.3091 (138s)
+fold 2 ep 1 loss 0.0278 (220s)
+fold 2 ep 2 loss 0.0071 (302s)
+fold 2 ep 3 loss 0.0028 (385s)
+fold 2 AUC frame 0.682 | n_train 30898 (pos 10837) | 516s
+fold 3 ep 0 loss 0.2950 (135s)
+fold 3 ep 1 loss 0.0297 (217s)
+fold 3 ep 2 loss 0.0083 (298s)
+fold 3 ep 3 loss 0.0023 (417s)
+fold 3 AUC frame 0.782 | n_train 30340 (pos 10234) | 560s
+fold 4 ep 0 loss 0.3085 (144s)
+fold 4 ep 1 loss 0.0364 (225s)
+fold 4 ep 2 loss 0.0089 (308s)
+fold 4 ep 3 loss 0.0033 (391s)
+fold 4 AUC frame 0.699 | n_train 31603 (pos 11500) | 526s
+
+E49 (pembanding): F1 A 0,797 | AUC A 0,878 ; E52 DINOv2 beku: F1 0,615-0,663
+>=  1 frame cheat: F1 A 0.589 | %pos normal 38.8 | AUC skor k-terbesar 0.706
+>=  2 frame cheat: F1 A 0.593 | %pos normal 37.4 | AUC skor k-terbesar 0.705
+>=  3 frame cheat: F1 A 0.595 | %pos normal 36.5 | AUC skor k-terbesar 0.704
+>=  5 frame cheat: F1 A 0.597 | %pos normal 35.0 | AUC skor k-terbesar 0.702
+>= 10 frame cheat: F1 A 0.602 | %pos normal 32.2 | AUC skor k-terbesar 0.698
+>= 15 frame cheat: F1 A 0.609 | %pos normal 29.6 | AUC skor k-terbesar 0.694
+rata-rata 30 frame: AUC A 0.697 | F1 terbaik di ambang OOF 0.624

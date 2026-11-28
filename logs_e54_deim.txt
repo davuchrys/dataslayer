@@ -1,0 +1,40 @@
+frame: normal 99293 | positif 25358 | diabaikan 75306
+DEIM backbone: missing 0 unexpected 0
+fold 0 ep 0 loss 0.4154 (147s)
+fold 0 ep 1 loss 0.0391 (238s)
+fold 0 ep 2 loss 0.0125 (332s)
+fold 0 ep 3 loss 0.0049 (429s)
+fold 0 AUC frame 0.734 | n_train 27975 (pos 8773) | 607s
+DEIM backbone: missing 0 unexpected 0
+fold 1 ep 0 loss 0.3965 (159s)
+fold 1 ep 1 loss 0.0434 (286s)
+fold 1 ep 2 loss 0.0122 (382s)
+fold 1 ep 3 loss 0.0075 (472s)
+fold 1 AUC frame 0.759 | n_train 29436 (pos 9336) | 637s
+DEIM backbone: missing 0 unexpected 0
+fold 2 ep 0 loss 0.3987 (175s)
+fold 2 ep 1 loss 0.0342 (276s)
+fold 2 ep 2 loss 0.0108 (388s)
+fold 2 ep 3 loss 0.0045 (489s)
+fold 2 AUC frame 0.653 | n_train 30898 (pos 10837) | 646s
+DEIM backbone: missing 0 unexpected 0
+fold 3 ep 0 loss 0.3798 (179s)
+fold 3 ep 1 loss 0.0343 (278s)
+fold 3 ep 2 loss 0.0093 (455s)
+fold 3 ep 3 loss 0.0050 (560s)
+fold 3 AUC frame 0.719 | n_train 30340 (pos 10234) | 718s
+DEIM backbone: missing 0 unexpected 0
+fold 4 ep 0 loss 0.3833 (208s)
+fold 4 ep 1 loss 0.0442 (351s)
+fold 4 ep 2 loss 0.0136 (475s)
+fold 4 ep 3 loss 0.0073 (588s)
+fold 4 AUC frame 0.497 | n_train 31603 (pos 11500) | 739s
+
+[deim] E49 (pembanding): F1 A 0,797 | E53 YOLO26s-cls 0,589-0,624 | E52 DINOv2 beku 0,615-0,663
+>=  1 frame cheat: F1 A 0.542 | %pos normal 46.0 | AUC skor k-terbesar 0.651
+>=  2 frame cheat: F1 A 0.545 | %pos normal 44.8 | AUC skor k-terbesar 0.650
+>=  3 frame cheat: F1 A 0.546 | %pos normal 44.1 | AUC skor k-terbesar 0.649
+>=  5 frame cheat: F1 A 0.547 | %pos normal 42.9 | AUC skor k-terbesar 0.648
+>= 10 frame cheat: F1 A 0.552 | %pos normal 40.3 | AUC skor k-terbesar 0.644
+>= 15 frame cheat: F1 A 0.555 | %pos normal 38.3 | AUC skor k-terbesar 0.641
+rata-rata 30 frame: AUC A 0.644 | F1 terbaik di ambang OOF 0.567

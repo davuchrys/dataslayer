@@ -1,0 +1,39 @@
+fold 0
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+  ep 0 loss 0.7667 | 364s
+  ep 1 loss 0.4228 | 707s
+  ep 2 loss 0.2445 | 1049s
+  ep 3 loss 0.1500 | 1391s
+  fold 0 AUC klip (label v2) 0.8793
+fold 1
+  ep 0 loss 0.7760 | 383s
+  ep 1 loss 0.4223 | 740s
+  ep 2 loss 0.2355 | 1099s
+  ep 3 loss 0.1517 | 1460s
+  fold 1 AUC klip (label v2) 0.8861
+fold 2
+  ep 0 loss 0.7796 | 396s
+  ep 1 loss 0.4338 | 759s
+  ep 2 loss 0.2432 | 1123s
+  ep 3 loss 0.1660 | 1488s
+  fold 2 AUC klip (label v2) 0.8679
+fold 3
+  ep 0 loss 0.7669 | 395s
+  ep 1 loss 0.4191 | 761s
+  ep 2 loss 0.2299 | 1127s
+  ep 3 loss 0.1583 | 1493s
+  fold 3 AUC klip (label v2) 0.8230
+fold 4
+  ep 0 loss 0.7797 | 399s
+  ep 1 loss 0.4327 | 766s
+  ep 2 loss 0.2342 | 1133s
+  ep 3 loss 0.1597 | 1501s
+  fold 4 AUC klip (label v2) 0.9072
+5 fold selesai
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+  ep 0 loss 0.7675 | 483s
+  ep 1 loss 0.4360 | 940s
+  ep 2 loss 0.2377 | 1397s
+  ep 3 loss 0.1504 | 1855s
+full selesai
+E76s7 SELESAI 12:00

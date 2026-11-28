@@ -1,0 +1,11 @@
+=== mulai e56_w3 22:21
+e56_w3_s1_seeds15: AUC video OOF 0.9532 | 2878s
+e56_w3_s1_seeds15 ditulis 1515
+beda label vs submissions/e55_w2_26subjek_15seed_thr0.5_LB0.8472.csv : 16
+=== selesai e56_w3 23:10
+=== mulai e56_w2lud 23:10
+e56_w2lud_s1_seeds15: AUC video OOF 0.9560 | 2758s
+e56_w2lud_s1_seeds15 ditulis 1515
+beda label vs submissions/e55_w2_26subjek_15seed_thr0.5_LB0.8472.csv : 9
+=== selesai e56_w2lud 23:56
+E56 SELESAI

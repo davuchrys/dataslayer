@@ -1,0 +1,148 @@
+frame: normal 99293 | positif 34081 | diabaikan 66583
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  41%|████      | 213/522 [00:00<00:00, 1296.27it/s]Loading weights:  66%|██████▌   | 343/522 [00:00<00:00, 1060.83it/s]Loading weights: 100%|██████████| 522/522 [00:00<00:00, 1280.32it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fold 0 ep 0 loss 0.4084 (1461s)
+fold 0 ep 1 loss 0.0583 (2694s)
+fold 0 ep 2 loss 0.0124 (3995s)
+fold 0 ep 3 loss 0.0045 (5271s)
+fold 0 AUC frame 0.782 | n_train 32336 (pos 13134) | 6142s
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  36%|███▌      | 186/522 [00:00<00:00, 1158.72it/s]Loading weights:  58%|█████▊    | 302/522 [00:00<00:00, 863.04it/s] Loading weights: 100%|██████████| 522/522 [00:00<00:00, 1272.76it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fold 1 ep 0 loss 0.3955 (1398s)
+fold 1 ep 1 loss 0.0530 (2717s)
+fold 1 ep 2 loss 0.0118 (4005s)
+fold 1 ep 3 loss 0.0029 (5287s)
+fold 1 AUC frame 0.834 | n_train 33797 (pos 13697) | 6013s
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  41%|████      | 214/522 [00:00<00:00, 1673.50it/s]Loading weights:  73%|███████▎  | 382/522 [00:00<00:00, 916.79it/s] Loading weights: 100%|██████████| 522/522 [00:00<00:00, 1355.81it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fold 2 ep 0 loss 0.4041 (1417s)
+fold 2 ep 1 loss 0.0546 (2812s)
+fold 2 ep 2 loss 0.0107 (4125s)
+fold 2 ep 3 loss 0.0030 (5456s)
+fold 2 AUC frame 0.803 | n_train 33859 (pos 13798) | 6143s
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  30%|██▉       | 155/522 [00:00<00:00, 1129.75it/s]Loading weights:  51%|█████▏    | 268/522 [00:00<00:00, 944.47it/s] Loading weights:  70%|██████▉   | 363/522 [00:00<00:00, 888.12it/s]Loading weights: 100%|██████████| 522/522 [00:00<00:00, 1289.61it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fold 3 ep 0 loss 0.4496 (1415s)
+fold 3 ep 1 loss 0.0567 (2766s)
+fold 3 ep 2 loss 0.0092 (4120s)
+fold 3 ep 3 loss 0.0023 (5493s)
+fold 3 AUC frame 0.796 | n_train 33997 (pos 13891) | 6202s
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  32%|███▏      | 169/522 [00:00<00:00, 1503.65it/s]Loading weights:  61%|██████▏   | 320/522 [00:00<00:00, 547.52it/s] Loading weights: 100%|██████████| 522/522 [00:00<00:00, 905.32it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fold 4 ep 0 loss 0.4201 (1396s)
+fold 4 ep 1 loss 0.0602 (2780s)
+fold 4 ep 2 loss 0.0131 (4167s)
+fold 4 ep 3 loss 0.0036 (5540s)
+Traceback (most recent call last):
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 217, in <module>
+    main()
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 197, in main
+    te = np.where(fold == f)[0]; P[te] = predict(net, paths[te], dev)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 141, in predict
+    for x, _ in dl:
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 725, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1531, in _next_data
+    return self._process_data(data, worker_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1569, in _process_data
+    data.reraise()
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\_utils.py", line 803, in reraise
+    raise exception
+RuntimeError: Caught RuntimeError in DataLoader worker process 2.
+Original Traceback (most recent call last):
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\worker.py", line 375, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 57, in fetch
+    return self.collate_fn(data)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 401, in default_collate
+    return collate(batch, collate_fn_map=default_collate_fn_map)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 215, in collate
+    collate(samples, collate_fn_map=collate_fn_map)
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 155, in collate
+    return collate_fn_map[elem_type](batch, collate_fn_map=collate_fn_map)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 273, in collate_tensor_fn
+    storage = elem._typed_storage()._new_shared(numel, device=elem.device)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\storage.py", line 1220, in _new_shared
+    untyped_storage = torch.UntypedStorage._new_shared(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\storage.py", line 421, in _new_shared
+    return cls._new_using_filename_cpu(size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Couldn't open shared file mapping: <torch_41676_4057202375_168>, error code: <1455>
+

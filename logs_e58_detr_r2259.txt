@@ -1,0 +1,102 @@
+frame: normal 99293 | positif 34081 | diabaikan 66583
+lanjut dari fold 4
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  20%|██        | 106/522 [00:00<00:00, 975.38it/s]Loading weights:  39%|███▉      | 204/522 [00:00<00:00, 548.92it/s]Loading weights:  58%|█████▊    | 304/522 [00:00<00:00, 667.27it/s]Loading weights: 100%|██████████| 522/522 [00:00<00:00, 992.96it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[W1125 23:00:19.000000000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 33554432 bytes (free: 2379218944, total: 6438780928).
+[W1125 23:00:20.000000000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 60817408 bytes (free: 2391801856, total: 6438780928).
+[W1125 23:00:21.000000000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 16777216 bytes (free: 2465202176, total: 6438780928).
+[W1125 23:00:21.000000000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 16777216 bytes (free: 2465202176, total: 6438780928).
+E:\Dataslayer2.0\.venv\Lib\site-packages\transformers\models\detr\modeling_detr.py:215: UserWarning: nvmlInit_v2 failed; omitting per-process memory info from CUDA out-of-memory messages. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10\cuda\CUDACachingAllocator.cpp:1350.)
+  return x * scale + bias
+Traceback (most recent call last):
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 217, in <module>
+    main()
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 190, in main
+    loss = nn.functional.binary_cross_entropy_with_logits(net(x.to(dev, non_blocking=True)).float(), yy.to(dev), pos_weight=pw)
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 77, in forward
+    def forward(self, x): return self.fc(self.drop(self.feat(x)))[:, 0]
+                                                   ^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 71, in feat
+    o = self.m(pixel_values=x)
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\transformers\utils\generic.py", line 1036, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\transformers\models\detr\modeling_detr.py", line 1204, in forward
+    vision_features = self.backbone(pixel_values, pixel_mask)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\transformers\models\detr\modeling_detr.py", line 282, in forward
+    features = self.model(pixel_values)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\timm\models\_features.py", line 352, in forward
+    return list(self._collect(x).values())
+                ^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\timm\models\_features.py", line 306, in _collect
+    x = module(x)
+        ^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\timm\models\resnet.py", line 273, in forward
+    x = self.bn3(x)
+        ^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\transformers\models\detr\modeling_detr.py", line 215, in forward
+    return x * scale + bias
+           ~~~~~~~~~~^~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.30 GiB is free. Of the allocated memory 2.54 GiB is allocated by PyTorch, and 80.38 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

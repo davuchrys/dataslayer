@@ -1,0 +1,4 @@
+Error calling Python override of QMainWindow::closeEvent(): Traceback (most recent call last):
+  File "E:\Dataslayer2.0\anotasi_teman\handoff_20261122\dataslayer4-annotator\tools\annotator.py", line 550, in closeEvent
+    self._loader.wait(5000)
+RuntimeError: libshiboken: Internal C++ object (ClipLoader) already deleted.

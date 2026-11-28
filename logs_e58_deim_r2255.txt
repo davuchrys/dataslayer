@@ -1,0 +1,87 @@
+frame: normal 99293 | positif 34081 | diabaikan 66583
+lanjut dari fold 4
+DEIM backbone: missing 0 unexpected 0
+[W1125 22:56:17.000000000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 58720256 bytes (free: 2551185408, total: 6438780928).
+[W1125 22:56:17.000000000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 58720256 bytes (free: 2580545536, total: 6438780928).
+Traceback (most recent call last):
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 217, in <module>
+    main()
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 190, in main
+    loss = nn.functional.binary_cross_entropy_with_logits(net(x.to(dev, non_blocking=True)).float(), yy.to(dev), pos_weight=pw)
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 77, in forward
+    def forward(self, x): return self.fc(self.drop(self.feat(x)))[:, 0]
+                                                   ^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 74, in feat
+    return self.m(x)[-1].mean((2, 3))
+           ^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\external\DEIM\engine\backbone\hgnetv2.py", line 540, in forward
+    x = stage(x)
+        ^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\external\DEIM\engine\backbone\hgnetv2.py", line 338, in forward
+    x = self.blocks(x)
+        ^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\external\DEIM\engine\backbone\hgnetv2.py", line 282, in forward
+    x = self.aggregation(x)
+        ^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\container.py", line 259, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\external\DEIM\engine\backbone\hgnetv2.py", line 89, in forward
+    x = self.lab(x)
+        ^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\external\DEIM\engine\backbone\hgnetv2.py", line 35, in forward
+    return self.scale * x + self.bias
+           ~~~~~~~~~~~~~~~^~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 56.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.40 GiB is free. Process 2136 has 17179869184.00 GiB memory in use. Process 10496 has 17179869184.00 GiB memory in use. Process 9584 has 17179869184.00 GiB memory in use. Process 10940 has 17179869184.00 GiB memory in use. Process 9320 has 17179869184.00 GiB memory in use. Process 9628 has 17179869184.00 GiB memory in use. Process 14364 has 17179869184.00 GiB memory in use. Process 14696 has 17179869184.00 GiB memory in use. Process 12428 has 17179869184.00 GiB memory in use. Process 16700 has 17179869184.00 GiB memory in use. Process 22976 has 17179869184.00 GiB memory in use. Process 21532 has 17179869184.00 GiB memory in use. Process 11268 has 17179869184.00 GiB memory in use. Process 16004 has 17179869184.00 GiB memory in use. Process 23132 has 17179869184.00 GiB memory in use. Process 15008 has 17179869184.00 GiB memory in use. Process 10792 has 17179869184.00 GiB memory in use. Process 6900 has 17179869184.00 GiB memory in use. Process 22340 has 17179869184.00 GiB memory in use. Process 18716 has 17179869184.00 GiB memory in use. Process 28856 has 17179869184.00 GiB memory in use. Process 61120 has 17179869184.00 GiB memory in use. Process 60604 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. Of the allocated memory 2.49 GiB is allocated by PyTorch, and 41.26 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

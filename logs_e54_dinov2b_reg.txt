@@ -1,0 +1,84 @@
+frame: normal 99293 | positif 25358 | diabaikan 75306
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+fold 0 ep 0 loss 0.3497 (1144s)
+fold 0 ep 1 loss 0.0545 (2761s)
+fold 0 ep 2 loss 0.0122 (4442s)
+fold 0 ep 3 loss 0.0018 (6187s)
+fold 0 AUC frame 0.859 | n_train 27975 (pos 8773) | 10553s
+fold 1 ep 0 loss 0.3505 (2735s)
+fold 1 ep 1 loss 0.0480 (5675s)
+fold 1 ep 2 loss 0.0135 (8319s)
+fold 1 ep 3 loss 0.0040 (10864s)
+fold 1 AUC frame 0.852 | n_train 29436 (pos 9336) | 13235s
+frame: normal 99293 | positif 25358 | diabaikan 75306
+lanjut dari fold 2
+Traceback (most recent call last):
+  File "E:\Dataslayer2.0\code_e49\e54_frame_backbone.py", line 190, in <module>
+    main()
+  File "E:\Dataslayer2.0\code_e49\e54_frame_backbone.py", line 163, in main
+    for x, yy in dl:
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 725, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1531, in _next_data
+    return self._process_data(data, worker_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1569, in _process_data
+    data.reraise()
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\_utils.py", line 803, in reraise
+    raise exception
+RuntimeError: Caught RuntimeError in DataLoader worker process 3.
+Original Traceback (most recent call last):
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\worker.py", line 375, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 57, in fetch
+    return self.collate_fn(data)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 401, in default_collate
+    return collate(batch, collate_fn_map=default_collate_fn_map)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 215, in collate
+    collate(samples, collate_fn_map=collate_fn_map)
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 155, in collate
+    return collate_fn_map[elem_type](batch, collate_fn_map=collate_fn_map)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\utils\data\_utils\collate.py", line 273, in collate_tensor_fn
+    storage = elem._typed_storage()._new_shared(numel, device=elem.device)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\storage.py", line 1220, in _new_shared
+    untyped_storage = torch.UntypedStorage._new_shared(
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\storage.py", line 421, in _new_shared
+    return cls._new_using_filename_cpu(size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Couldn't open shared file mapping: <torch_125048_4257764619_18>, error code: <1455>
+
+--- restart bersih 13:3x (crash sebelumnya: 2 proses rfdetr nyasar ikut jalan, RAM habis) ---
+frame: normal 99293 | positif 25358 | diabaikan 75306
+lanjut dari fold 2
+fold 2 ep 0 loss 0.3568 (2246s)
+fold 2 ep 1 loss 0.0544 (4491s)
+fold 2 ep 2 loss 0.0072 (6740s)
+fold 2 ep 3 loss 0.0006 (8985s)
+fold 2 AUC frame 0.817 | n_train 30898 (pos 10837) | 9275s
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+fold 3 ep 0 loss 0.3331 (1970s)
+fold 3 ep 1 loss 0.0488 (4177s)
+fold 3 ep 2 loss 0.0082 (6389s)
+fold 3 ep 3 loss 0.0013 (8656s)
+fold 3 AUC frame 0.809 | n_train 30340 (pos 10234) | 8981s
+fold 4 ep 0 loss 0.3318 (4559s)
+fold 4 ep 1 loss 0.0540 (9087s)
+fold 4 ep 2 loss 0.0086 (13935s)
+fold 4 ep 3 loss 0.0020 (18215s)
+fold 4 AUC frame 0.706 | n_train 31603 (pos 11500) | 18511s
+
+[dinov2b_reg] E49 (pembanding): F1 A 0,797 | E53 YOLO26s-cls 0,589-0,624 | E52 DINOv2 beku 0,615-0,663
+>=  1 frame cheat: F1 A 0.677 | %pos normal 23.8 | AUC skor k-terbesar 0.775
+>=  2 frame cheat: F1 A 0.680 | %pos normal 22.8 | AUC skor k-terbesar 0.776
+>=  3 frame cheat: F1 A 0.682 | %pos normal 22.0 | AUC skor k-terbesar 0.776
+>=  5 frame cheat: F1 A 0.685 | %pos normal 20.5 | AUC skor k-terbesar 0.777
+>= 10 frame cheat: F1 A 0.692 | %pos normal 17.9 | AUC skor k-terbesar 0.775
+>= 15 frame cheat: F1 A 0.698 | %pos normal 16.1 | AUC skor k-terbesar 0.773
+rata-rata 30 frame: AUC A 0.777 | F1 terbaik di ambang OOF 0.700

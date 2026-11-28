@@ -1,0 +1,12 @@
+{
+  "features/human_intervals.csv": "dd531a482a5f434ee29fe557cd21e52a876c75bb441c10ed637a2267e515822b",
+  "features/train_clips.csv": "8bf9bce9a21e9413afd0ac34b9ca185580410e87251c2fd7ec1522b987fc6846",
+  "features/train_clips_auto.csv": "0f5fb4fb0f7af3e76f2c3d19f40d0a214fa45a61de86ab01c0c842d1679a0908",
+  "features/train_meta.csv": "02c7142c6a3e9b667362b5002ebfe28fe56191a91107440f11f12349112845f7",
+  "features/folds.csv": "4adc4dff3ac8d429f978604fef8e713789c0f077e8ca114be8f723f0353b17c9",
+  "src/labels_from_human.py": "4e94a03c3e25e99e598881661c8c148ae98b3617881470706b9b58a4823b05bd",
+  "src/common.py": "ac528b98cba02a6e9a4bcf7630e69776944c126ee1dd430748a196f2e9fce4fc",
+  "features/per_video_phase_starts.csv": "03b2b9520d9d1fdbbb8a2c0b73c5bc9ed114d2b6b98510fcb43f5672712d14eb",
+  "label_report.json": "eb8baade357f03eed1640b232b2850f5d941adb68cc70a58ae0bdbaf128b216d",
+  "README.md": "23fcf7afec53df7fbc64b2994717105df589d608ddebadec4191fed44b27eda2"
+}

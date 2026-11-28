@@ -1,0 +1,13 @@
+=== mulai e63_msinp_p0.5_a0.1_s1_seeds3 14:21
+e63_msinp_p0.5_a0.1_s1_seeds3: AUC video OOF 0.9454 | 163s
+=== mulai e63_mstmp_p0.5_a0.1_s1_seeds3 14:24
+e63_mstmp_p0.5_a0.1_s1_seeds3: AUC video OOF 0.9364 | 166s
+=== mulai e63_msinp_p0.5_a0.3_s1_seeds3 14:27
+e63_msinp_p0.5_a0.3_s1_seeds3: AUC video OOF 0.9467 | 164s
+E55 w2 (3 seed sama)       F1 A 0.7967 (seed min 0.778) | AUC 0.8797 | F1 B 0.7878 | %pos normal 11.3 | UseSW 77.2 ChkSW-FP 15.5 Peek 57.5 LookA-FP 14.1 RHN 61.0 | test pos 333 0->1 4 1->0 5
+e63_msinp_p0.5_a0.1_s1_seeds3 F1 A 0.7902 (seed min 0.782) | AUC 0.8606 | F1 B 0.7803 | %pos normal 10.8 | UseSW 76.9 ChkSW-FP 16.3 Peek 52.0 LookA-FP 14.3 RHN 56.5 | test pos 291 0->1 17 1->0 60
+E55 w2 (3 seed sama)       F1 A 0.7967 (seed min 0.778) | AUC 0.8797 | F1 B 0.7878 | %pos normal 11.3 | UseSW 77.2 ChkSW-FP 15.5 Peek 57.5 LookA-FP 14.1 RHN 61.0 | test pos 333 0->1 4 1->0 5
+e63_mstmp_p0.5_a0.1_s1_seeds3 F1 A 0.7655 (seed min 0.759) | AUC 0.8600 | F1 B 0.7557 | %pos normal 15.5 | UseSW 79.6 ChkSW-FP 20.6 Peek 57.7 LookA-FP 21.4 RHN 59.6 | test pos 357 0->1 63 1->0 40
+E55 w2 (3 seed sama)       F1 A 0.7967 (seed min 0.778) | AUC 0.8797 | F1 B 0.7878 | %pos normal 11.3 | UseSW 77.2 ChkSW-FP 15.5 Peek 57.5 LookA-FP 14.1 RHN 61.0 | test pos 333 0->1 4 1->0 5
+e63_msinp_p0.5_a0.3_s1_seeds3 F1 A 0.7923 (seed min 0.788) | AUC 0.8624 | F1 B 0.7930 | %pos normal  9.4 | UseSW 75.1 ChkSW-FP 12.6 Peek 47.4 LookA-FP 13.0 RHN 52.6 | test pos 283 0->1 13 1->0 64
+E63 SELESAI 14:30

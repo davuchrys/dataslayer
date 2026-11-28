@@ -1,0 +1,7 @@
+=== e67_full_w2b 22:14
+e67_full_w2b_s1_seeds15: full selesai | 156s
+=== e67_full_e51 22:17
+e67_full_e51_s1_seeds15: full selesai | 157s
+=== e67_full_lud 22:20
+e67_full_lud_s1_seeds15: full selesai | 158s
+E67 SELESAI 22:22

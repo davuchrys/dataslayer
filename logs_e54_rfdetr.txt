@@ -1,0 +1,39 @@
+frame: normal 99293 | positif 25358 | diabaikan 75306
+E:\Dataslayer2.0\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+E:\Dataslayer2.0\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+fold 0 ep 0 loss 0.5100 (207s)
+fold 0 ep 1 loss 0.1503 (372s)
+fold 0 ep 2 loss 0.0497 (547s)
+fold 0 ep 3 loss 0.0178 (708s)
+fold 0 AUC frame 0.786 | n_train 27975 (pos 8773) | 870s
+fold 1 ep 0 loss 0.4906 (199s)
+fold 1 ep 1 loss 0.1489 (364s)
+fold 1 ep 2 loss 0.0590 (534s)
+fold 1 ep 3 loss 0.0149 (695s)
+fold 1 AUC frame 0.808 | n_train 29436 (pos 9336) | 863s
+fold 2 ep 0 loss 0.5042 (218s)
+fold 2 ep 1 loss 0.1576 (415s)
+fold 2 ep 2 loss 0.0612 (624s)
+fold 2 ep 3 loss 0.0146 (835s)
+fold 2 AUC frame 0.779 | n_train 30898 (pos 10837) | 985s
+fold 3 ep 0 loss 0.4740 (240s)
+fold 3 ep 1 loss 0.1490 (434s)
+fold 3 ep 2 loss 0.0460 (623s)
+fold 3 ep 3 loss 0.0163 (818s)
+fold 3 AUC frame 0.737 | n_train 30340 (pos 10234) | 963s
+fold 4 ep 0 loss 0.4625 (219s)
+fold 4 ep 1 loss 0.1387 (393s)
+fold 4 ep 2 loss 0.0501 (601s)
+fold 4 ep 3 loss 0.0191 (814s)
+fold 4 AUC frame 0.580 | n_train 31603 (pos 11500) | 966s
+
+[rfdetr] E49 (pembanding): F1 A 0,797 | E53 YOLO26s-cls 0,589-0,624 | E52 DINOv2 beku 0,615-0,663
+>=  1 frame cheat: F1 A 0.617 | %pos normal 32.0 | AUC skor k-terbesar 0.715
+>=  2 frame cheat: F1 A 0.620 | %pos normal 30.6 | AUC skor k-terbesar 0.715
+>=  3 frame cheat: F1 A 0.621 | %pos normal 29.5 | AUC skor k-terbesar 0.714
+>=  5 frame cheat: F1 A 0.624 | %pos normal 27.7 | AUC skor k-terbesar 0.713
+>= 10 frame cheat: F1 A 0.628 | %pos normal 24.6 | AUC skor k-terbesar 0.708
+>= 15 frame cheat: F1 A 0.627 | %pos normal 22.7 | AUC skor k-terbesar 0.703
+rata-rata 30 frame: AUC A 0.708 | F1 terbaik di ambang OOF 0.628

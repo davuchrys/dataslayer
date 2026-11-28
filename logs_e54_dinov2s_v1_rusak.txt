@@ -1,0 +1,21 @@
+frame: normal 99293 | positif 25358 | diabaikan 75306
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+E:\Dataslayer2.0\code_e49\e54_frame_backbone.py:147: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  opt.zero_grad(set_to_none=True); scaler.scale(loss).backward(); scaler.step(opt); scaler.update(); sch.step()
+fold 0 ep 0 loss 0.6404 (268s)
+fold 0 ep 1 loss 0.2182 (501s)
+fold 0 ep 2 loss 0.0637 (736s)
+fold 0 ep 3 loss 0.0134 (963s)
+fold 0 AUC frame 0.671 | n_train 27975 (pos 8773) | 1228s
+E:\Dataslayer2.0\code_e49\e54_frame_backbone.py:147: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  npos, nneg = (y[tr] == 1).sum(), (y[tr] == 0).sum()
+fold 1 ep 0 loss 0.9448 (273s)
+fold 1 ep 1 loss 0.9493 (546s)
+fold 1 ep 2 loss 0.7372 (804s)
+fold 1 ep 3 loss 0.3254 (1058s)
+fold 1 AUC frame 0.632 | n_train 29436 (pos 9336) | 1224s
+fold 2 ep 0 loss 0.6004 (292s)
+fold 2 ep 1 loss 0.7865 (527s)
+fold 2 ep 2 loss 0.9065 (800s)
+fold 2 ep 3 loss 0.8990 (1073s)
+fold 2 AUC frame 0.404 | n_train 30898 (pos 10837) | 1239s

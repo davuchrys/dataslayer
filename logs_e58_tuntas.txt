@@ -1,0 +1,32 @@
+=== deim percobaan 1 mulai fold 4 22:55 -> logs_e58_deim_r2255.txt
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 56.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.40 GiB is free. Process 2136 has 17179869184.00 GiB memory in use. Process 10496 has 17179869184.00 GiB memory in use. Process 9584 has 17179869184.00 GiB memory in use. Process 10940 has 17179869184.00 GiB memory in use. Process 9320 has 17179869184.00 GiB memory in use. Process 9628 has 17179869184.00 GiB memory in use. Process 14364 has 17179869184.00 GiB memory in use. Process 14696 has 17179869184.00 GiB memory in use. Process 12428 has 17179869184.00 GiB memory in use. Process 16700 has 17179869184.00 GiB memory in use. Process 22976 has 17179869184.00 GiB memory in use. Process 21532 has 17179869184.00 GiB memory in use. Process 11268 has 17179869184.00 GiB memory in use. Process 16004 has 17179869184.00 GiB memory in use. Process 23132 has 17179869184.00 GiB memory in use. Process 15008 has 17179869184.00 GiB memory in use. Process 10792 has 17179869184.00 GiB memory in use. Process 6900 has 17179869184.00 GiB memory in use. Process 22340 has 17179869184.00 GiB memory in use. Process 18716 has 17179869184.00 GiB memory in use. Process 28856 has 17179869184.00 GiB memory in use. Process 61120 has 17179869184.00 GiB memory in use. Process 60604 has 17179869184.00 GiB memory in use. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. Of the allocated memory 2.49 GiB is allocated by PyTorch, and 41.26 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+=== deim selesai percobaan 1 22:56
+=== deim percobaan 2 mulai fold 4 22:57 -> logs_e58_deim_r2257.txt
+torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+=== deim selesai percobaan 2 22:57
+=== deim percobaan 3 mulai fold 4 22:58 -> logs_e58_deim_r2258.txt
+torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+=== deim selesai percobaan 3 22:58
+=== detr percobaan 1 mulai fold 4 22:59 -> logs_e58_detr_r2259.txt
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.30 GiB is free. Of the allocated memory 2.54 GiB is allocated by PyTorch, and 80.38 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+=== detr selesai percobaan 1 23:00
+=== detr percobaan 2 mulai fold 4 23:01 -> logs_e58_detr_r2301.txt
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+=== detr selesai percobaan 2 23:01
+=== detr percobaan 3 mulai fold 4 23:02 -> logs_e58_detr_r2302.txt
+RuntimeError: bad allocation
+=== detr selesai percobaan 3 23:02
+=== yolo26 percobaan 1 mulai fold 0 23:03 -> logs_e58_yolo26_r2303.txt
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.68 GiB is free. Of the allocated memory 2.19 GiB is allocated by PyTorch, and 44.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+=== yolo26 selesai percobaan 1 23:04
+=== yolo26 percobaan 2 mulai fold 0 23:05 -> logs_e58_yolo26_r2305.txt
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 6.00 GiB of which 2.66 GiB is free. Of the allocated memory 2.21 GiB is allocated by PyTorch, and 44.43 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+=== yolo26 selesai percobaan 2 23:05
+=== yolo26 percobaan 3 mulai fold 0 23:06 -> logs_e58_yolo26_r2306.txt
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+=== yolo26 selesai percobaan 3 23:06
+E58 TUNTAS SEMUA

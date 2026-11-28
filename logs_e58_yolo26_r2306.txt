@@ -1,0 +1,28 @@
+frame: normal 99293 | positif 34081 | diabaikan 66583
+[W1125 23:06:38.000000000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 146800640 bytes (free: 2582642688, total: 6438780928).
+Traceback (most recent call last):
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 217, in <module>
+    main()
+  File "E:\Dataslayer2.0\code_e49\e58_frame_native.py", line 193, in main
+    nn.utils.clip_grad_norm_(net.parameters(), 1.0); opt.step(); opt.zero_grad(set_to_none=True)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\utils\clip_grad.py", line 41, in _no_grad_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\utils\clip_grad.py", line 231, in clip_grad_norm_
+    _clip_grads_with_norm_(parameters, max_norm, total_norm, foreach)
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\utils\clip_grad.py", line 41, in _no_grad_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\nn\utils\clip_grad.py", line 164, in _clip_grads_with_norm_
+    clip_coef = max_norm / (total_norm + 1e-6)
+                ~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\_tensor.py", line 39, in wrapped
+    return f(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Dataslayer2.0\.venv\Lib\site-packages\torch\_tensor.py", line 1122, in __rdiv__
+    return self.reciprocal() * other
+           ^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+

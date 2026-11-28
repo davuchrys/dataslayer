@@ -1,0 +1,17 @@
+frame: normal 99293 | positif 34081 | diabaikan 66583
+lanjut dari fold 4
+DEIM backbone: missing 0 unexpected 0
+fold 4 ep 0 loss 0.3106 (489s)
+fold 4 ep 1 loss 0.0209 (854s)
+fold 4 ep 2 loss 0.0056 (1231s)
+fold 4 ep 3 loss 0.0024 (1608s)
+fold 4 AUC frame 0.714 | n_train 33707 (pos 13604) | 1898s
+
+[deim E58 640x352] E49 (pembanding): F1 A 0,797 | E53 YOLO26s-cls 0,589-0,624 | E52 DINOv2 beku 0,615-0,663
+>=  1 frame cheat: F1 A 0.517 | %pos normal 55.6 | AUC skor k-terbesar 0.695
+>=  2 frame cheat: F1 A 0.527 | %pos normal 53.5 | AUC skor k-terbesar 0.695
+>=  3 frame cheat: F1 A 0.532 | %pos normal 52.3 | AUC skor k-terbesar 0.695
+>=  5 frame cheat: F1 A 0.541 | %pos normal 50.2 | AUC skor k-terbesar 0.694
+>= 10 frame cheat: F1 A 0.557 | %pos normal 46.6 | AUC skor k-terbesar 0.693
+>= 15 frame cheat: F1 A 0.573 | %pos normal 43.2 | AUC skor k-terbesar 0.692
+rata-rata 30 frame: AUC A 0.696 | F1 terbaik di ambang OOF 0.601

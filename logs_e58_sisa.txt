@@ -1,0 +1,17 @@
+=== mulai deim 10:33
+RuntimeError: Caught RuntimeError in DataLoader worker process 0.
+RuntimeError: Couldn't open shared file mapping: <torch_25272_2010290315_2>, error code: <1455>
+=== selesai deim 11:02
+=== mulai detr 11:02
+fold 0 AUC frame 0.782 | n_train 32336 (pos 13134) | 6142s
+fold 1 AUC frame 0.834 | n_train 33797 (pos 13697) | 6013s
+fold 2 AUC frame 0.803 | n_train 33859 (pos 13798) | 6143s
+fold 3 AUC frame 0.796 | n_train 33997 (pos 13891) | 6202s
+RuntimeError: Caught RuntimeError in DataLoader worker process 2.
+RuntimeError: Couldn't open shared file mapping: <torch_41676_4057202375_168>, error code: <1455>
+=== selesai detr 20:23
+=== mulai yolo26 20:23
+RuntimeError: Caught RuntimeError in DataLoader worker process 3.
+RuntimeError: Couldn't open shared file mapping: <torch_52036_1673522595_10>, error code: <1455>
+=== selesai yolo26 20:24
+E58 SISA SEMUA SELESAI

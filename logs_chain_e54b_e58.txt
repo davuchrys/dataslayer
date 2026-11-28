@@ -1,0 +1,45 @@
+=== lanjut dinov2b_reg dari fold 2 13:35
+fold 0 AUC frame 0.859 | n_train 27975 (pos 8773) | 10553s
+fold 1 AUC frame 0.852 | n_train 29436 (pos 9336) | 13235s
+RuntimeError: Caught RuntimeError in DataLoader worker process 3.
+RuntimeError: Couldn't open shared file mapping: <torch_125048_4257764619_18>, error code: <1455>
+fold 2 AUC frame 0.817 | n_train 30898 (pos 10837) | 9275s
+fold 3 AUC frame 0.809 | n_train 30340 (pos 10234) | 8981s
+fold 4 AUC frame 0.706 | n_train 31603 (pos 11500) | 18511s
+>=  1 frame cheat: F1 A 0.677 | %pos normal 23.8 | AUC skor k-terbesar 0.775
+>=  2 frame cheat: F1 A 0.680 | %pos normal 22.8 | AUC skor k-terbesar 0.776
+>=  3 frame cheat: F1 A 0.682 | %pos normal 22.0 | AUC skor k-terbesar 0.776
+>=  5 frame cheat: F1 A 0.685 | %pos normal 20.5 | AUC skor k-terbesar 0.777
+>= 10 frame cheat: F1 A 0.692 | %pos normal 17.9 | AUC skor k-terbesar 0.775
+>= 15 frame cheat: F1 A 0.698 | %pos normal 16.1 | AUC skor k-terbesar 0.773
+rata-rata 30 frame: AUC A 0.777 | F1 terbaik di ambang OOF 0.700
+=== selesai dinov2b_reg 00:05
+=== mulai rfdetr 00:05
+fold 0 AUC frame 0.793 | n_train 32336 (pos 13134) | 3843s
+fold 1 AUC frame 0.826 | n_train 33797 (pos 13697) | 3968s
+fold 2 AUC frame 0.730 | n_train 33859 (pos 13798) | 3981s
+fold 3 AUC frame 0.732 | n_train 33997 (pos 13891) | 4044s
+fold 4 AUC frame 0.755 | n_train 33707 (pos 13604) | 4014s
+>=  1 frame cheat: F1 A 0.536 | %pos normal 52.9 | AUC skor k-terbesar 0.735
+>=  2 frame cheat: F1 A 0.544 | %pos normal 51.1 | AUC skor k-terbesar 0.736
+>=  3 frame cheat: F1 A 0.553 | %pos normal 49.5 | AUC skor k-terbesar 0.736
+>=  5 frame cheat: F1 A 0.564 | %pos normal 47.3 | AUC skor k-terbesar 0.737
+>= 10 frame cheat: F1 A 0.580 | %pos normal 43.3 | AUC skor k-terbesar 0.735
+>= 15 frame cheat: F1 A 0.594 | %pos normal 40.3 | AUC skor k-terbesar 0.733
+rata-rata 30 frame: AUC A 0.728 | F1 terbaik di ambang OOF 0.617
+=== selesai rfdetr 06:19
+=== mulai dinov2s 06:19
+fold 0 AUC frame 0.869 | n_train 32336 (pos 13134) | 2213s
+fold 1 AUC frame 0.865 | n_train 33797 (pos 13697) | 2390s
+fold 2 AUC frame 0.761 | n_train 33859 (pos 13798) | 2400s
+fold 3 AUC frame 0.546 | n_train 33997 (pos 13891) | 2432s
+fold 4 AUC frame 0.767 | n_train 33707 (pos 13604) | 2388s
+>=  1 frame cheat: F1 A 0.552 | %pos normal 50.1 | AUC skor k-terbesar 0.738
+>=  2 frame cheat: F1 A 0.562 | %pos normal 48.3 | AUC skor k-terbesar 0.739
+>=  3 frame cheat: F1 A 0.568 | %pos normal 47.1 | AUC skor k-terbesar 0.739
+>=  5 frame cheat: F1 A 0.575 | %pos normal 45.5 | AUC skor k-terbesar 0.740
+>= 10 frame cheat: F1 A 0.589 | %pos normal 42.2 | AUC skor k-terbesar 0.739
+>= 15 frame cheat: F1 A 0.597 | %pos normal 39.8 | AUC skor k-terbesar 0.736
+rata-rata 30 frame: AUC A 0.735 | F1 terbaik di ambang OOF 0.634
+=== selesai dinov2s 09:59
+=== mulai deim 09:59

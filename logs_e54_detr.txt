@@ -1,0 +1,110 @@
+frame: normal 99293 | positif 25358 | diabaikan 75306
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  44%|####3     | 228/522 [00:00<00:00, 2257.62it/s]Loading weights:  87%|########6 | 454/522 [00:00<00:00, 1563.42it/s]Loading weights: 100%|##########| 522/522 [00:00<00:00, 1841.98it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fold 0 ep 0 loss 0.5096 (549s)
+fold 0 ep 1 loss 0.0948 (1061s)
+fold 0 ep 2 loss 0.0291 (1517s)
+fold 0 ep 3 loss 0.0105 (2257s)
+fold 0 AUC frame 0.746 | n_train 27975 (pos 8773) | 3162s
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  40%|####      | 211/522 [00:00<00:00, 1753.87it/s]Loading weights:  74%|#######4  | 387/522 [00:00<00:00, 1033.13it/s]Loading weights: 100%|##########| 522/522 [00:00<00:00, 1489.84it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fold 1 ep 0 loss 0.4960 (443s)
+fold 1 ep 1 loss 0.1051 (875s)
+fold 1 ep 2 loss 0.0327 (1282s)
+fold 1 ep 3 loss 0.0085 (1705s)
+fold 1 AUC frame 0.747 | n_train 29436 (pos 9336) | 2744s
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  39%|###8      | 201/522 [00:00<00:00, 1547.46it/s]Loading weights:  68%|######8   | 356/522 [00:00<00:00, 786.63it/s] Loading weights: 100%|##########| 522/522 [00:00<00:00, 1228.08it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fold 2 ep 0 loss 0.4880 (627s)
+fold 2 ep 1 loss 0.0860 (1223s)
+fold 2 ep 2 loss 0.0270 (1834s)
+fold 2 ep 3 loss 0.0054 (2441s)
+fold 2 AUC frame 0.738 | n_train 30898 (pos 10837) | 3404s
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:   8%|7         | 40/522 [00:00<00:02, 225.46it/s]Loading weights:  26%|##6       | 136/522 [00:00<00:00, 429.14it/s]Loading weights:  38%|###8      | 200/522 [00:01<00:02, 150.15it/s]Loading weights:  44%|####3     | 228/522 [00:01<00:02, 100.09it/s]Loading weights:  47%|####7     | 247/522 [00:02<00:04, 66.18it/s] Loading weights:  51%|#####1    | 268/522 [00:02<00:03, 69.94it/s]Loading weights:  55%|#####5    | 289/522 [00:02<00:02, 78.14it/s]Loading weights:  58%|#####8    | 305/522 [00:03<00:02, 83.57it/s]Loading weights:  62%|######2   | 324/522 [00:03<00:02, 96.06it/s]Loading weights:  72%|#######2  | 377/522 [00:03<00:00, 161.68it/s]Loading weights: 100%|##########| 522/522 [00:03<00:00, 153.74it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fold 3 ep 0 loss 0.5082 (454s)
+fold 3 ep 1 loss 0.0980 (864s)
+fold 3 ep 2 loss 0.0238 (1241s)
+fold 3 ep 3 loss 0.0059 (1644s)
+fold 3 AUC frame 0.784 | n_train 30340 (pos 10234) | 2140s
+Loading weights:   0%|          | 0/522 [00:00<?, ?it/s]Loading weights:  17%|#7        | 91/522 [00:00<00:01, 281.82it/s]Loading weights:  23%|##2       | 120/522 [00:00<00:02, 143.19it/s]Loading weights:  26%|##6       | 136/522 [00:01<00:03, 101.52it/s]Loading weights:  28%|##8       | 147/522 [00:06<00:34, 10.78it/s] Loading weights:  30%|##9       | 154/522 [00:07<00:35, 10.48it/s]Loading weights:  47%|####7     | 246/522 [00:07<00:07, 34.86it/s]Loading weights:  63%|######2   | 328/522 [00:07<00:03, 63.70it/s]Loading weights: 100%|##########| 522/522 [00:07<00:00, 66.53it/s]
+[transformers] [1mDetrModel LOAD REPORT[0m from: E:\Dataslayer2.0\models\pretrained\detr-resnet-50
+Key                                                            | Status     |  | 
+---------------------------------------------------------------+------------+--+-
+model.backbone.model.layer2.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.bias                           | UNEXPECTED |  | 
+class_labels_classifier.weight                                 | UNEXPECTED |  | 
+bbox_predictor.layers.{0, 1, 2}.weight                         | UNEXPECTED |  | 
+model.backbone.model.layer1.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+model.backbone.model.layer4.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+class_labels_classifier.bias                                   | UNEXPECTED |  | 
+model.backbone.model.layer3.0.downsample.1.num_batches_tracked | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+fold 4 ep 0 loss 0.4508 (466s)
+fold 4 ep 1 loss 0.0877 (906s)
+fold 4 ep 2 loss 0.0312 (1336s)
+fold 4 ep 3 loss 0.0074 (1759s)
+fold 4 AUC frame 0.609 | n_train 31603 (pos 11500) | 2132s
+
+[detr] E49 (pembanding): F1 A 0,797 | E53 YOLO26s-cls 0,589-0,624 | E52 DINOv2 beku 0,615-0,663
+>=  1 frame cheat: F1 A 0.592 | %pos normal 36.0 | AUC skor k-terbesar 0.689
+>=  2 frame cheat: F1 A 0.594 | %pos normal 34.8 | AUC skor k-terbesar 0.688
+>=  3 frame cheat: F1 A 0.597 | %pos normal 33.9 | AUC skor k-terbesar 0.687
+>=  5 frame cheat: F1 A 0.600 | %pos normal 32.3 | AUC skor k-terbesar 0.685
+>= 10 frame cheat: F1 A 0.605 | %pos normal 29.3 | AUC skor k-terbesar 0.681
+>= 15 frame cheat: F1 A 0.608 | %pos normal 27.1 | AUC skor k-terbesar 0.677
+rata-rata 30 frame: AUC A 0.681 | F1 terbaik di ambang OOF 0.608

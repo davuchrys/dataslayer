@@ -1,0 +1,39 @@
+frame: normal 99293 | positif 34081 | diabaikan 66583
+E:\Dataslayer2.0\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+E:\Dataslayer2.0\.venv\Lib\site-packages\torch\jit\_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+fold 0 ep 0 loss 0.3808 (818s)
+fold 0 ep 1 loss 0.0992 (1592s)
+fold 0 ep 2 loss 0.0189 (2408s)
+fold 0 ep 3 loss 0.0040 (3260s)
+fold 0 AUC frame 0.793 | n_train 32336 (pos 13134) | 3843s
+fold 1 ep 0 loss 0.4397 (880s)
+fold 1 ep 1 loss 0.1074 (1747s)
+fold 1 ep 2 loss 0.0263 (2616s)
+fold 1 ep 3 loss 0.0049 (3486s)
+fold 1 AUC frame 0.826 | n_train 33797 (pos 13697) | 3968s
+fold 2 ep 0 loss 0.3900 (898s)
+fold 2 ep 1 loss 0.0942 (1766s)
+fold 2 ep 2 loss 0.0225 (2631s)
+fold 2 ep 3 loss 0.0034 (3499s)
+fold 2 AUC frame 0.730 | n_train 33859 (pos 13798) | 3981s
+fold 3 ep 0 loss 0.4260 (899s)
+fold 3 ep 1 loss 0.0928 (1776s)
+fold 3 ep 2 loss 0.0233 (2658s)
+fold 3 ep 3 loss 0.0039 (3540s)
+fold 3 AUC frame 0.732 | n_train 33997 (pos 13891) | 4044s
+fold 4 ep 0 loss 0.3931 (898s)
+fold 4 ep 1 loss 0.1019 (1773s)
+fold 4 ep 2 loss 0.0249 (2652s)
+fold 4 ep 3 loss 0.0056 (3523s)
+fold 4 AUC frame 0.755 | n_train 33707 (pos 13604) | 4014s
+
+[rfdetr E58 640x352] E49 (pembanding): F1 A 0,797 | E53 YOLO26s-cls 0,589-0,624 | E52 DINOv2 beku 0,615-0,663
+>=  1 frame cheat: F1 A 0.536 | %pos normal 52.9 | AUC skor k-terbesar 0.735
+>=  2 frame cheat: F1 A 0.544 | %pos normal 51.1 | AUC skor k-terbesar 0.736
+>=  3 frame cheat: F1 A 0.553 | %pos normal 49.5 | AUC skor k-terbesar 0.736
+>=  5 frame cheat: F1 A 0.564 | %pos normal 47.3 | AUC skor k-terbesar 0.737
+>= 10 frame cheat: F1 A 0.580 | %pos normal 43.3 | AUC skor k-terbesar 0.735
+>= 15 frame cheat: F1 A 0.594 | %pos normal 40.3 | AUC skor k-terbesar 0.733
+rata-rata 30 frame: AUC A 0.728 | F1 terbaik di ambang OOF 0.617

@@ -1,0 +1,8 @@
+entri 208 | baru 48 | subjek ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26']
+video cheat yang belum dianotasi: 0 []
+tidak ada masalah
+ditulis anotasi_teman/cheat_intervals_compact_v2.txt 208 baris
+e51_ivpos26_s1_seeds15: AUC video OOF 0.9561 | 1395s
+e51_ivpos26_s1_seeds15 ditulis 1515
+beda label vs submissions/e49_ivpos_interval_e46setelan_15seed_thr0.5_LB0.8395.csv : 28
+E51 SELESAI 18:21

@@ -1,0 +1,36 @@
+frame: normal 99293 | positif 34081 | diabaikan 66583
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+fold 0 ep 0 loss 0.4322 (503s)
+fold 0 ep 1 loss 0.1042 (976s)
+fold 0 ep 2 loss 0.0383 (1460s)
+fold 0 ep 3 loss 0.0072 (1941s)
+fold 0 AUC frame 0.869 | n_train 32336 (pos 13134) | 2213s
+fold 1 ep 0 loss 0.4310 (536s)
+fold 1 ep 1 loss 0.1104 (1096s)
+fold 1 ep 2 loss 0.0267 (1628s)
+fold 1 ep 3 loss 0.0058 (2161s)
+fold 1 AUC frame 0.865 | n_train 33797 (pos 13697) | 2390s
+fold 2 ep 0 loss 0.4167 (568s)
+fold 2 ep 1 loss 0.0997 (1104s)
+fold 2 ep 2 loss 0.0350 (1636s)
+fold 2 ep 3 loss 0.0045 (2171s)
+fold 2 AUC frame 0.761 | n_train 33859 (pos 13798) | 2400s
+fold 3 ep 0 loss 0.8013 (574s)
+fold 3 ep 1 loss 0.8211 (1112s)
+fold 3 ep 2 loss 0.7762 (1651s)
+fold 3 ep 3 loss 0.6892 (2190s)
+fold 3 AUC frame 0.546 | n_train 33997 (pos 13891) | 2432s
+fold 4 ep 0 loss 0.3970 (554s)
+fold 4 ep 1 loss 0.0965 (1092s)
+fold 4 ep 2 loss 0.0321 (1628s)
+fold 4 ep 3 loss 0.0022 (2159s)
+fold 4 AUC frame 0.767 | n_train 33707 (pos 13604) | 2388s
+
+[dinov2s E58 448x252] E49 (pembanding): F1 A 0,797 | E53 YOLO26s-cls 0,589-0,624 | E52 DINOv2 beku 0,615-0,663
+>=  1 frame cheat: F1 A 0.552 | %pos normal 50.1 | AUC skor k-terbesar 0.738
+>=  2 frame cheat: F1 A 0.562 | %pos normal 48.3 | AUC skor k-terbesar 0.739
+>=  3 frame cheat: F1 A 0.568 | %pos normal 47.1 | AUC skor k-terbesar 0.739
+>=  5 frame cheat: F1 A 0.575 | %pos normal 45.5 | AUC skor k-terbesar 0.740
+>= 10 frame cheat: F1 A 0.589 | %pos normal 42.2 | AUC skor k-terbesar 0.739
+>= 15 frame cheat: F1 A 0.597 | %pos normal 39.8 | AUC skor k-terbesar 0.736
+rata-rata 30 frame: AUC A 0.735 | F1 terbaik di ambang OOF 0.634

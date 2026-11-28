@@ -1,0 +1,61 @@
+=== mulai deim 19:36
+fold 0 AUC frame 0.734 | n_train 27975 (pos 8773) | 607s
+fold 1 AUC frame 0.759 | n_train 29436 (pos 9336) | 637s
+fold 2 AUC frame 0.653 | n_train 30898 (pos 10837) | 646s
+fold 3 AUC frame 0.719 | n_train 30340 (pos 10234) | 718s
+fold 4 AUC frame 0.497 | n_train 31603 (pos 11500) | 739s
+>=  1 frame cheat: F1 A 0.542 | %pos normal 46.0 | AUC skor k-terbesar 0.651
+>=  2 frame cheat: F1 A 0.545 | %pos normal 44.8 | AUC skor k-terbesar 0.650
+>=  3 frame cheat: F1 A 0.546 | %pos normal 44.1 | AUC skor k-terbesar 0.649
+>=  5 frame cheat: F1 A 0.547 | %pos normal 42.9 | AUC skor k-terbesar 0.648
+>= 10 frame cheat: F1 A 0.552 | %pos normal 40.3 | AUC skor k-terbesar 0.644
+>= 15 frame cheat: F1 A 0.555 | %pos normal 38.3 | AUC skor k-terbesar 0.641
+rata-rata 30 frame: AUC A 0.644 | F1 terbaik di ambang OOF 0.567
+=== selesai deim 20:46
+=== mulai detr 20:46
+fold 0 AUC frame 0.746 | n_train 27975 (pos 8773) | 3162s
+fold 1 AUC frame 0.747 | n_train 29436 (pos 9336) | 2744s
+fold 2 AUC frame 0.738 | n_train 30898 (pos 10837) | 3404s
+fold 3 AUC frame 0.784 | n_train 30340 (pos 10234) | 2140s
+fold 4 AUC frame 0.609 | n_train 31603 (pos 11500) | 2132s
+>=  1 frame cheat: F1 A 0.592 | %pos normal 36.0 | AUC skor k-terbesar 0.689
+>=  2 frame cheat: F1 A 0.594 | %pos normal 34.8 | AUC skor k-terbesar 0.688
+>=  3 frame cheat: F1 A 0.597 | %pos normal 33.9 | AUC skor k-terbesar 0.687
+>=  5 frame cheat: F1 A 0.600 | %pos normal 32.3 | AUC skor k-terbesar 0.685
+>= 10 frame cheat: F1 A 0.605 | %pos normal 29.3 | AUC skor k-terbesar 0.681
+>= 15 frame cheat: F1 A 0.608 | %pos normal 27.1 | AUC skor k-terbesar 0.677
+rata-rata 30 frame: AUC A 0.681 | F1 terbaik di ambang OOF 0.608
+=== selesai detr 01:36
+=== mulai rfdetr 01:36
+fold 0 AUC frame 0.786 | n_train 27975 (pos 8773) | 870s
+fold 1 AUC frame 0.808 | n_train 29436 (pos 9336) | 863s
+fold 2 AUC frame 0.779 | n_train 30898 (pos 10837) | 985s
+fold 3 AUC frame 0.737 | n_train 30340 (pos 10234) | 963s
+fold 4 AUC frame 0.580 | n_train 31603 (pos 11500) | 966s
+>=  1 frame cheat: F1 A 0.617 | %pos normal 32.0 | AUC skor k-terbesar 0.715
+>=  2 frame cheat: F1 A 0.620 | %pos normal 30.6 | AUC skor k-terbesar 0.715
+>=  3 frame cheat: F1 A 0.621 | %pos normal 29.5 | AUC skor k-terbesar 0.714
+>=  5 frame cheat: F1 A 0.624 | %pos normal 27.7 | AUC skor k-terbesar 0.713
+>= 10 frame cheat: F1 A 0.628 | %pos normal 24.6 | AUC skor k-terbesar 0.708
+>= 15 frame cheat: F1 A 0.627 | %pos normal 22.7 | AUC skor k-terbesar 0.703
+rata-rata 30 frame: AUC A 0.708 | F1 terbaik di ambang OOF 0.628
+=== selesai rfdetr 03:08
+=== mulai dinov2s 03:08
+fold 0 AUC frame 0.791 | n_train 27975 (pos 8773) | 1145s
+fold 1 AUC frame 0.798 | n_train 29436 (pos 9336) | 1059s
+fold 2 AUC frame 0.830 | n_train 30898 (pos 10837) | 1069s
+fold 3 AUC frame 0.799 | n_train 30340 (pos 10234) | 1071s
+fold 4 AUC frame 0.690 | n_train 31603 (pos 11500) | 1125s
+>=  1 frame cheat: F1 A 0.643 | %pos normal 28.7 | AUC skor k-terbesar 0.750
+>=  2 frame cheat: F1 A 0.647 | %pos normal 27.4 | AUC skor k-terbesar 0.750
+>=  3 frame cheat: F1 A 0.649 | %pos normal 26.5 | AUC skor k-terbesar 0.750
+>=  5 frame cheat: F1 A 0.650 | %pos normal 25.3 | AUC skor k-terbesar 0.748
+>= 10 frame cheat: F1 A 0.655 | %pos normal 22.5 | AUC skor k-terbesar 0.746
+>= 15 frame cheat: F1 A 0.658 | %pos normal 20.4 | AUC skor k-terbesar 0.742
+rata-rata 30 frame: AUC A 0.744 | F1 terbaik di ambang OOF 0.663
+=== selesai dinov2s 04:52
+=== mulai dinov2b_reg 04:52
+fold 0 AUC frame 0.859 | n_train 27975 (pos 8773) | 10553s
+fold 1 AUC frame 0.852 | n_train 29436 (pos 9336) | 13235s
+=== selesai dinov2b_reg 13:28
+E54 SEMUA SELESAI

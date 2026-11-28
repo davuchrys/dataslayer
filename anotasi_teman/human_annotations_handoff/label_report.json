@@ -1,0 +1,22 @@
+{
+  "pairs": 182,
+  "unsure": 0,
+  "clips": 6456,
+  "phase_class_changed": 249,
+  "binary_phase_changed": 145,
+  "boundary_changed": 499,
+  "visible_changed": 0,
+  "front_start_distribution": {
+    "count": 182.0,
+    "mean": 8.206593406593406,
+    "std": 0.8739700739281824,
+    "min": 4.8,
+    "25%": 7.8,
+    "50%": 8.2,
+    "75%": 8.7,
+    "max": 10.6
+  },
+  "phase_positive_before": 0.2461276332094176,
+  "phase_positive_after": 0.23296158612143741,
+  "human_intervals_sha256": "dd531a482a5f434ee29fe557cd21e52a876c75bb441c10ed637a2267e515822b"
+}

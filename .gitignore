@@ -1,0 +1,35 @@
+# Dataset bersifat rahasia (berisi wajah) — jangan pernah di-commit
+data/
+processed/
+models/
+*.zip
+*.MOV
+*.jpg
+
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# tambahan untuk repo (28 Nov)
+_viewer_venv/
+.venv_annot/
+_untrusted_teman/
+pretrained/
+third_party/
+external/
+jurnal/papers/
+*.pdf
+*.png
+*.jpeg
+*.mp4
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+processed/
+fusion_3world.*
+notebooks/08_struktur_test.ipynb
+src/test_structure.py

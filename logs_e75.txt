@@ -1,0 +1,9 @@
+=== e75_tcn 23:43
+e75_tcn_s1_seeds15: AUC video OOF 0.9484 | 899s
+=== e75_full_tcn 23:58
+e75_full_tcn_s1_seeds15: full selesai | 177s
+=== e75_tf 00:01
+e75_tf_s1_seeds15: AUC video OOF 0.9392 | 1472s
+=== e75_full_tf 00:25
+e75_full_tf_s1_seeds15: full selesai | 297s
+E75 SELESAI 00:30
