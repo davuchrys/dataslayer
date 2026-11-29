@@ -1,0 +1,16 @@
+fold 0
+  ep 0 loss 0.7853 | 375s
+  ep 1 loss 0.4302 | 727s
+  ep 2 loss 0.2466 | 1070s
+  ep 3 loss 0.1582 | 1418s
+  fold 0 AUC klip (label v2) 0.8776
+fold 1
+  ep 0 loss 0.7702 | 387s
+  ep 1 loss 0.4213 | 745s
+  ep 2 loss 0.2355 | 1103s
+  ep 3 loss 0.1596 | 1462s
+  fold 1 AUC klip (label v2) 0.8746
+fold 2
+  ep 0 loss 0.7711 | 385s
+  ep 1 loss 0.4268 | 746s
+  ep 2 loss 0.2328 | 1106s

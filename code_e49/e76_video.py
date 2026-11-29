@@ -35,8 +35,9 @@ beh = np.where((lab == 0) | (y == 1), clips.behavior_idx.values, -1)
 vst = clips.video_id.map(off.offset).values; vn = clips.video_id.map(off.n_frame).values
 st0 = vst + clips.start.values
 print(f'klip {len(clips)} | berlabel {np.isfinite(y).sum()} | cheat {np.nansum(y):.0f}', flush=True)
-TR = np.load(PROCESSED_DIR / 'crop76' / 'train.npy', mmap_mode='r')
-TE = np.load(PROCESSED_DIR / 'crop76' / 'test.npy', mmap_mode='r')
+CROP = os.environ.get('CROP', 'crop76')   # E77: crop77 = kepala+bahu
+TR = np.load(PROCESSED_DIR / CROP / 'train.npy', mmap_mode='r')
+TE = np.load(PROCESSED_DIR / CROP / 'test.npy', mmap_mode='r')
 MEAN = torch.tensor([0.43216, 0.394666, 0.37645]).view(1, 3, 1, 1, 1) * 255   # CPU: worker DataLoader tidak boleh menyentuh CUDA
 STD = torch.tensor([0.22803, 0.22145, 0.216989]).view(1, 3, 1, 1, 1) * 255
 
